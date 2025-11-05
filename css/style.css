@@ -1,0 +1,132 @@
+@import url('reset.css');
+
+.container {
+    font-size: 19px;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 400;
+    width: 1400px;
+    margin: 0 auto;
+}
+
+.header {
+    padding-top: 40px;
+    margin-bottom: 110px;   
+}
+
+
+.logo {
+    display: inline-block;
+    font-size: 24px;
+}
+
+.logo span {
+    margin-left: 40px;
+}
+
+.logo__shanti {
+    width: 100%;
+    max-width: 110px;
+}
+
+
+.images__convert {
+    margin-bottom: 60px;
+}
+
+.practice__yoga {
+    border-radius: 25px;
+    margin-bottom: 40px;
+}
+
+.yoga_class__first picture img{
+    display: block;
+    margin: 0 auto;
+    margin-top: 40px;
+    margin-bottom: 10px;
+    width: 20%;
+}
+
+.yoga_class__first p {
+    text-align: center;
+}
+
+.read__element {
+    display: inline-block;
+    margin-top: 20px;
+}
+
+.read-elem-icon {
+    width: 30%;
+}
+
+.read__element span {
+    display: inline-block;
+    margin-top: 30px;
+    text-align: center;
+}
+
+.decor__element {
+    display: block;
+    margin-bottom: 20px;
+}
+
+
+.practice__yoga {
+    display: inline-block;
+    margin: 0 auto;
+}
+
+.practice__yoga img {
+    padding-bottom: 20px;
+}
+
+.practice__yoga p {
+    text-align: center;
+    font-size: 32px;
+}
+
+.lessons__yoga {
+    display:inline-block;
+    margin-left: 80px;
+
+}
+
+.lessons__yoga img {
+    width: 100%;
+    padding-bottom: 20px;
+}
+
+.lessons__yoga p {
+    
+    text-align: center;
+    font-size: 24px;
+}
+
+.yoga__advanced {
+    margin-top: 30px;
+}
+
+.yoga__advanced p {
+    text-align: center;
+    font-size: 24px;
+}
+
+.yoga__advanced img {
+    width: 100%;
+    padding-bottom: 20px;
+}
+
+
+.contain__footer {
+    display: block;
+    margin: 10px auto;
+}
+
+.contain__footer img {
+    padding: 20px;
+}
+
+.contain__footer span {
+    font-size: 24px;
+    margin-left: 40px;
+}
